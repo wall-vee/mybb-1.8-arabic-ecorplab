@@ -9,8 +9,7 @@
 - **License / الترخيص:** GPL-3.0
 
 ---
-
-## ✨ المميزات (العربية)
+المميزات (العربية)
 
 - **تعريب شامل بنسبة 100% (أكثر من 7,100 نص):** يغطي واجهة المنتدى، لوحة تحكم العضو (UserCP)، لوحة المشرفين (ModCP)، ولوحة تحكم الإدارة (AdminCP) بالكامل.
 - **تعريب كامل لإعدادات المنتدى (Board Settings):** يشمل ترجمة جميع مجموعات وإعدادات لوحة التحكم (29 مجموعة / +260 إعداداً) داخل ملف `admin/config_settings.lang.php`.
@@ -21,7 +20,7 @@
 
 ---
 
-## ✨ Features (English)
+## Features (English)
 
 - **100% Complete Coverage (7,100+ Strings):** Full translation for Forum Frontend, User CP, Moderator CP, and Admin CP—built cleanly from MyBB `1.8.41`.
 - **Translated Board Settings:** Includes translations for all **29 Board Setting Groups & 260+ settings** inside `admin/config_settings.lang.php`.
@@ -32,7 +31,7 @@
 
 ---
 
-## 📦 محتويات الحزمة (Package Structure)
+محتويات الحزمة (Package Structure)
 
 ```text
 Upload/
@@ -70,7 +69,8 @@ Set Admin CP Language (Optional):
 Go to Admin CP → Configuration → Control Panel Preferences (Global) → Control Panel Language → select العربية (Arabic) and save.
 Enable Auto RTL Layout:
 Go to Admin CP → Configuration → Plugins and click Activate next to التوجيه التلقائي للعربية (Auto RTL).
-🔄 التحديث أو إلغاء التثبيت (Upgrading / Uninstalling)
+
+ التحديث أو إلغاء التثبيت (Upgrading / Uninstalling)
 To disable automatic RTL CSS injection without deleting the language pack, simply Deactivate the Auto RTL plugin in Admin CP → Plugins.
 No database tables or core MyBB files are modified.
  الترخيص والدعم (License & Credits)

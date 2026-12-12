@@ -1,0 +1,4 @@
+(License & Credits)
+Released under the GNU General Public License v3.0 (GPL-3.0).
+Maintained & published by eCorpLab — https://ecorplab.xyz
+-vee
